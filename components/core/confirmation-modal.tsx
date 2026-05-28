@@ -58,7 +58,7 @@ export default function ConfirmationModal({
         )}
 
         {/* Content */}
-        <div className="flex flex-col items-center text-center mt-2">
+        <div className="fcol items-center text-center mt-2">
           {variant === "destructive" && (
             <div className="size-12 bg-destructive/10 border border-destructive/20 rounded-full flex items-center justify-center mb-4">
               <WarningIcon size={24} className="text-destructive animate-pulse" />
@@ -77,14 +77,14 @@ export default function ConfirmationModal({
             onClick={onClose}
             disabled={isLoading}
             variant="outline"
-            className="flex-grow bg-white text-black rounded-xl text-xs font-semibold py-5 cursor-pointer"
+            className="grow bg-white text-black rounded-xl text-xs font-semibold py-5 cursor-pointer"
           >
             {cancelText}
           </Button>
           <Button
             onClick={handleConfirm}
             disabled={isLoading}
-            className={`flex-grow rounded-xl text-xs font-bold py-5 cursor-pointer ${
+            className={`grow rounded-xl text-xs font-bold py-5 cursor-pointer ${
               variant === "destructive"
                 ? "bg-destructive text-destructive-foreground hover:bg-destructive/90"
                 : "bg-primary text-primary-foreground hover:bg-primary/90"
